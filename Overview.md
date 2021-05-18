@@ -66,13 +66,22 @@ From Wikipedia [1]:
 Official site: http://www.lua.org/
 
 
-
 ## Installation Guide
+
+## Installation Guide for v5 and above
+A few easy steps to get up and running; firstly, we make sure we have ScriptHook. Then, we grab LuaPlugin, placing the files/folder from the `GameDir-GTAV` directory into your GTAV Game Directory (where the gta5.exe is located). Following that, we take either the `LuaPlugin_ForDevelopers.asi` **OR** `LuaPlugin_ForUsers.asi` files (**NOT BOTH | ONLY ONE**) and place it where our ScriptHook is located.
+
+1. Make sure you have ScriptHook
+2. [Download JM36 GTAV LuaPlugin](https://github.com/JayMontana36/LuaPlugin-GTAV/releases)
+3. Place the contents of `GameDir-GTAV` into your GTAV Game Directory (where the gta5.exe is located)
+4. Place **ONE** of the LuaPlugin ASI files where ScriptHook is located
+
+## Installation Guide for v3 and older
 
 A few easy steps to get up and running; firstly, we make sure we have ScriptHook. Then, we grab LuaPlugin, placing the files/folder from the `GameDir-GTAV` directory into your GTAV Game Directory (where the gta5.exe is located). Following that, we take either the `LuaPlugin_ForDevelopers.asi` **OR** `LuaPlugin_ForUsers.asi` files (**NOT BOTH | ONLY ONE**) and place it where our ScriptHook is located. Afterwards, the `ScriptsDir-Lua` directory we can place literally anywhere we want and name it anything/whatever we want; make a note of what you named it and where you placed it. Lastly, head back to the GTAV Game Directory and go into the underlying `scripts` directory; open the `main.lua` script/file with an editor of your choice and change/set the `Scripts_Path` variable (by the top, in the config section) to the location and name that you put the `ScriptsDir-Lua` as.
 
 1. Make sure you have ScriptHook
-2. [Download JM36 GTAV LuaPlugin](https://github.com/JayMontana36/LuaPlugin-GTAV/archive/refs/heads/master.zip)
+2. [Download JM36 GTAV LuaPlugin](https://github.com/JayMontana36/LuaPlugin-GTAV/releases)
 3. Place the contents of `GameDir-GTAV` into your GTAV Game Directory (where the gta5.exe is located)
 4. Place **ONE** of the LuaPlugin ASI files where ScriptHook is located
 5. Place the `ScriptsDir-Lua` directory anywhere (and optionally rename it to whatever you want it to be), making a note of that for the next step.
