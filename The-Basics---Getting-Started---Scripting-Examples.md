@@ -14,11 +14,11 @@ return {
 
 ### Example #2 (Basic/Wait):
 ```
---[[ (Optionally) Localize the print function for faster access ]]
+--[[ (Optionally) Localize the print function for faster access aka lower latency and etc. ]]
 local print = print
 
 --[[ Create an integer number variable to store the time in for when your script should run next ]]
-local TimeToWaitUntil = 0 -- 
+local TimeToWaitUntil = 0 -- Default to 0 on script startup
 
 return {
     --[[ Info - a table variable containing various common information from within the game ]]
@@ -40,13 +40,13 @@ return {
 {
     Time	--[[ integer number ]]
     Player	{
-		    Id		--[[ void - nothing ]]
-		    Ped		--[[ Ped Entity Id/Handle ]]
+		    Id		--[[ Id/Handle ]]
+		    Ped		--[[ Ped/Entity Id/Handle ]]
 		    Coords	--[[ Vector3 ]]
 		    Vehicle	{
 				    IsIn	--[[ boolean - Is Player In The Vehicle ]]
 				    IsOp	--[[ boolean - Is Player Operating The Vehicle ]]
-				    Id		--[[ Vehicle Entity Id/Handle ]]
+				    Id		--[[ Vehicle/Entity Id/Handle ]]
 				    NetId	--[[ integer Network Id/Handle ]]
 				    Model	--[[ hash ]]
 				    Name	--[[ string ]]
