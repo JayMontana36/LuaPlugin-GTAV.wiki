@@ -75,7 +75,7 @@ A few easy steps to get up and running; firstly, we make sure we have ScriptHook
 2. [Download JM36 GTAV LuaPlugin](https://github.com/JayMontana36/LuaPlugin-GTAV/releases)
 3. Place the contents of `GameDir-GTAV` into your GTAV Game Directory (where the gta5.exe is located)
 4. Place **ONE** of the LuaPlugin ASI files where ScriptHook is located
-5. ***COMPLETELY OPTIONAL BUT ALSO VERY HIGHLY RECOMMENDED*** [Function (Re)Mapper](https://github.com/JayMontana36/GTAV_LP_JM36-FunctionRemapper/releases)
+5. ***COMPLETELY OPTIONAL BUT ALSO VERY HIGHLY RECOMMENDED FOR DEVELOPERS***: [Function (Re)Mapper](https://github.com/JayMontana36/GTAV_LP_JM36-FunctionRemapper/releases)
 
 ## Installation Guide for v3 and older
 
