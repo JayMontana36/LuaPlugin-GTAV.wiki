@@ -2,7 +2,7 @@
 The `loop()` function is what's run on every game frame; be careful of what you put here as you can potentially freeze or crash your game, but such is life - trial and error, live and learn. You can actually be(come) quite creative here, skipping a few frames if you don't want or need your code to be run on every frame, by utilizing a counting/number variable and an if statement for example.
 
 ### Example #1 (Very Basic And Barebones):
-```
+```Lua
 --[[ (Optionally) Localize the print function for faster access ]]
 local print = print
 return {
@@ -13,7 +13,7 @@ return {
 ```
 
 ### Example #2 (Basic/Wait):
-```
+```Lua
 --[[ (Optionally) Localize the print function for faster access aka lower latency and etc. ]]
 local print = print
 
@@ -68,7 +68,7 @@ return {
 }
 ```
 ### Usage Examples:
-```
+```Lua
 return {
     loop = function(Info)
                --[[ Get the player's ped entity ID ]]
