@@ -2,6 +2,8 @@ See "**[./__Internal/](https://github.com/JayMontana36/LuaPlugin-GTAV/tree/maste
 
 Will update down below soon enough with some tips and tricks (and documentation stuff) for more "complex" natives uses; currently it's a bit of a useless example for a simple native, and an example that is no longer really relevant anymore thanks to the advancements made with the new natives lib generator that I recently pioneered to replace the old/legacy Function (Re)Mapper and internal "FiveMifying".
 
+See [https://github.com/JayMontana36/LuaPlugin-GTAV/wiki/Native:-GetShapeTestResult](https://github.com/JayMontana36/LuaPlugin-GTAV/wiki/Native:-GetShapeTestResult) instead for now.
+
 
 ***
 
