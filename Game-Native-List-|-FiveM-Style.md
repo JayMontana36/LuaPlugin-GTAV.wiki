@@ -1,3 +1,9 @@
+See "[./__Internal/](https://github.com/JayMontana36/LuaPlugin-GTAV/tree/master/GameDir-GTAV/scripts/ScriptsDir-Lua/__Internal/)0A_Natives-\*.lua" for a current up to date list of natives; some additional/other native (re)implementations can be found in "[./__libs](https://github.com/JayMontana36/LuaPlugin-GTAV/tree/master/GameDir-GTAV/scripts/ScriptsDir-Lua/__libs)"; old page below.
+
+
+***
+
+
 Literally just a list of all of the FiveM Style Game Native Function Calls available in LuaPlugin for reference, mainly due to some differences here and there between the names in Lua Plugin vs the names in FiveM Native Reference, as well as other places, primarily due to other places having and using updated/new names. You can cross-reference the FiveM Native Reference with this list in order to help you find the game native functions that you are (or were) looking for or wanting to use but couldn't find due to function name differences.
 
 Example:
