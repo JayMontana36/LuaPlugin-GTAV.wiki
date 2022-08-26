@@ -1,6 +1,6 @@
-See "[./__Internal/](https://github.com/JayMontana36/LuaPlugin-GTAV/tree/master/GameDir-GTAV/scripts/ScriptsDir-Lua/__Internal/)0A_Natives-\*.lua" for a current up to date list of natives; some additional/other native (re)implementations can be found in "[./__libs](https://github.com/JayMontana36/LuaPlugin-GTAV/tree/master/GameDir-GTAV/scripts/ScriptsDir-Lua/__libs)"; old page below.
+See "**[./__Internal/](https://github.com/JayMontana36/LuaPlugin-GTAV/tree/master/GameDir-GTAV/scripts/ScriptsDir-Lua/__Internal/)0A_Natives-\*.lua**" for a current up to date list of natives; some additional/other native (re)implementations can be found in "**[./__libs](https://github.com/JayMontana36/LuaPlugin-GTAV/tree/master/GameDir-GTAV/scripts/ScriptsDir-Lua/__libs)**"; old page below.
 
-Will update down below with tips and tricks (and documentation stuff) for more "complex" natives uses, currently it's a bit of a useless example for a simple native, and an example that is no longer really relevant anymore thanks to advancements with the natives lib generator.
+Will update down below soon enough with some tips and tricks (and documentation stuff) for more "complex" natives uses; currently it's a bit of a useless example for a simple native, and an example that is no longer really relevant anymore thanks to the advancements made with the new natives lib generator that I recently pioneered to replace the old/legacy Function (Re)Mapper and internal "FiveMifying".
 
 
 ***
