@@ -115,8 +115,8 @@ The `init()` function is what's run on script initialization/startup (alongside 
 
 The `stop()` function is what's run on script termination, which _should_ be used for cleaning up of your script and/or it's doings in the game (such as removing any entities that your script spawned and has track of, or reverting some change made, etc.)
 
-## Keys
-`Keys.lua` contains mapping of common keyboard keys; use this for reference or `require` it in your scripts, used with `IsKeyPressed()` function.
+## Keys (depreciated)
+`Keys.lua` (depreciated) contains mapping of common keyboard keys; use this for reference or `require` it in your scripts (depreciated), used with `IsKeyPressed` function (depreciated, use `IsControlPressed` function and `IsUsingKeyboard` function instead).
 
 ### Have Fun!
 
