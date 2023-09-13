@@ -79,17 +79,19 @@ You have two options here:
 ## Installing "ForUsers"/"ForUsrs" and "ForDevelopers"/"ForDevs" specific releases zips
 A few easy steps to get up and running; firstly, we make sure we have ScriptHook. Then, we grab LuaPlugin, extracting everything directly into your GTAV Game Directory (where the gta5.exe is located, placing/merging the `scripts` folder there, and placing the `LuaPlugin_ForUsers.asi` **OR** `LuaPlugin_ForDevelopers.asi` files there).
 
-1. Make sure you have ScriptHook
-2. [Download JM36 GTAV LuaPlugin](https://github.com/JayMontana36/LuaPlugin-GTAV/releases)
-3. Place the contents of the downloaded ("ForUsers"/"ForUsrs" or "ForDevelopers"/"ForDevs") release zip directly into your GTAV Game Directory (where the gta5.exe is located)
+1. Ensure you have [Visual C++ Redistributable Packages for Visual Studio 2013](https://www.microsoft.com/en-us/download/details.aspx?id=40784) installed.
+2. Make sure you have [ScriptHookV](http://www.dev-c.com/gtav/scripthookv/) installed.
+3. Download [JM36 GTAV LuaPlugin](https://github.com/JayMontana36/LuaPlugin-GTAV/releases).
+4. Place the contents of the downloaded ("ForUsers"/"ForUsrs" or "ForDevelopers"/"ForDevs") release zip directly into your GTAV Game Directory (where the gta5.exe is located).
 
 ## Installing "Source code" zips
 A few easy steps to get up and running; firstly, we make sure we have ScriptHook. Then, we grab LuaPlugin, placing the files/folder from the `GameDir-GTAV` directory into your GTAV Game Directory (where the gta5.exe is located). Following that, we take either the `LuaPlugin_ForDevelopers.asi` **OR** `LuaPlugin_ForUsers.asi` files (**NOT BOTH | ONLY ONE**) and place it where our ScriptHook is located.
 
-1. Make sure you have ScriptHook
-2. [Download JM36 GTAV LuaPlugin](https://github.com/JayMontana36/LuaPlugin-GTAV/releases)
-3. Place the contents of `GameDir-GTAV` into your GTAV Game Directory (where the gta5.exe is located)
-4. Place **ONE** of the LuaPlugin ASI files where ScriptHook is located
+1. Ensure you have [Visual C++ Redistributable Packages for Visual Studio 2013](https://www.microsoft.com/en-us/download/details.aspx?id=40784) installed.
+2. Make sure you have [ScriptHookV](http://www.dev-c.com/gtav/scripthookv/) installed.
+3. Download [JM36 GTAV LuaPlugin](https://github.com/JayMontana36/LuaPlugin-GTAV/releases).
+4. Place the contents of `GameDir-GTAV` into your GTAV Game Directory (where the gta5.exe is located).
+5. Place **ONE** of the LuaPlugin ASI files either into your GTAV Game Directory (where the gta5.exe is located) or where ScriptHookV is located.
 
 ## First Script
 
